@@ -1,3 +1,5 @@
+
+
 # Artifacts for the Paper "*Exploring LLMs for Initial Seed Augmentation in Smart Contract Fuzzing with Vulnerability-Guided Prioritization*"
 
 This repository contains the experimental artifacts supporting our research.
@@ -15,7 +17,7 @@ To reproduce the results, follow the steps below:
 ### 1. Clone the Repository and Submodules
 
 ```bash
-git clone https://github.com/pamunb/SmartChat-Artifact.git
+git clone https://github.com/faustocarva/SmartChat-Artifact.git
 cd SmartChat-Artifact
 git submodule update --init --recursive
 ```
@@ -155,4 +157,3 @@ For comparison with the ConFuzzius:
 ```bash
 python3.8 ../scripts/statistical_eval.py ./smartchat.csv ./confuzzius.csv
 ```
-
